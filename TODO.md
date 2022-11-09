@@ -1,0 +1,1 @@
+- [ ] 【2022-11-09】调研[openai/whisper](https://github.com/openai/whisper)与现有方法的结合

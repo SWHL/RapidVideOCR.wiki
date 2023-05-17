@@ -20,7 +20,7 @@
 
     ![image](https://github.com/SWHL/RapidVideOCR/assets/28639377/62870c6e-4950-4dc3-a99f-ef94b0a3e92d)
 
-4. 各个部分介绍
+4. 界面各个部分介绍
     - 图像目录：指的是**VideoSubFinder**软件生成的**RGBImages**或者**TXTImages**目录，必须是这两个目录之一
     - 保存路径：识别转换后的结果，包括srt文件和txt文件
     - 叠图识别：勾选后，会识别速度变快。准确率可能差些

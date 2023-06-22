@@ -18,10 +18,13 @@
 2. 解压zip包，双击`RapidVideOCR.exe`（以Windows平台为例）
 3. 界面如下图所示：
 
-    ![image](https://img-blog.csdnimg.cn/8bc1f4f932f1432bafb1551dd47a3614.png)
+<img width="375" alt="image" src="https://github.com/SWHL/RapidVideOCR/assets/28639377/47fef4d4-ec88-4474-a360-839039b0ac9b">  <img width="375" alt="image" src="https://github.com/SWHL/RapidVideOCR/assets/28639377/5fe7eea6-30a7-4ef7-86a5-1b68b5f44778">
 
 4. 界面各个部分介绍
+  - RapidVideOCR:
     - 图像目录：指的是**VideoSubFinder**软件生成的**RGBImages**或者**TXTImages**目录，必须是这两个目录之一
     - 保存路径：识别转换后的结果，包括srt文件和txt文件
     - 叠图识别：勾选后，识别速度会变快。准确率可能差些
+  - VideoSubFinder + RapidVideOCR:
+    - 
 5. 上述都填好之后，点击OK按钮，即可开始识别。

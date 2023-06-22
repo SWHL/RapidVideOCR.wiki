@@ -1,4 +1,9 @@
-#### ♠ 2023-06-04 Desktop v0.0.2 update:
+#### 🐲2023-06-22 v2.2.0 update:
+- This version is compatible with `v2.1.x`, that is, the previous usage is still available.
+- To integrate VSF's CLI into the library, just specify the full path of `VideoSubFinderWXW.exe`.
+- Add batch recognition function, specify the video directory, and then automatically extract all video subtitles in the directory
+- Use example, see: [demo.py](https://github.com/SWHL/RapidVideOCR/blob/main/demo.py)
+#### ♠2023-06-04 Desktop v0.0.2 update:
 - Fix issue #30: Keep the last selected directory.
 #### 😀2023-05-12 v2.1.7 update:
 - Optimize code

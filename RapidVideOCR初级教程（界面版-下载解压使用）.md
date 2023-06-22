@@ -18,7 +18,7 @@
 2. 解压zip包，双击`RapidVideOCR.exe`（以Windows平台为例）
 3. 界面如下图所示：
 
-    ![image](https://github.com/SWHL/RapidVideOCR/assets/28639377/62870c6e-4950-4dc3-a99f-ef94b0a3e92d)
+    ![image](https://img-blog.csdnimg.cn/8bc1f4f932f1432bafb1551dd47a3614.png)
 
 4. 界面各个部分介绍
     - 图像目录：指的是**VideoSubFinder**软件生成的**RGBImages**或者**TXTImages**目录，必须是这两个目录之一

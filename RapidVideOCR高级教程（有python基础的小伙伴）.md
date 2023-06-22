@@ -40,7 +40,7 @@
                                 The full path of RGBImages or TXTImages.
         -s SAVE_DIR, --save_dir SAVE_DIR
                                 The path of saving the recognition result. Default is
-                                "results" under the current directory.
+                                "outputs" under the current directory.
         -o {srt,txt,all}, --out_format {srt,txt,all}
                                 Output file format. Default is "all".
         -m {single,concat}, --mode {single,concat}

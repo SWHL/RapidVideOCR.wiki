@@ -26,5 +26,7 @@
     - 保存路径：识别转换后的结果，包括srt文件和txt文件
     - 叠图识别：勾选后，识别速度会变快。准确率可能差些
   - VideoSubFinder + RapidVideOCR:
-    - 
+    - VSF exe路径：本地安装的VideoSubFinder全路径，例如:`G:\ProgramFiles\VideoSubFinder_6.10_x64\Release_x64\VideoSubFinderWXW.exe`
+    - 视频目录：想要提取硬字幕的视频所在目录
+    - 保存路径：保存提取结果的目录
 5. 上述都填好之后，点击OK按钮，即可开始识别。

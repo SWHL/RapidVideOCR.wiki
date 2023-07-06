@@ -18,15 +18,16 @@
 2. 解压zip包，双击`RapidVideOCR.exe`（以Windows平台为例）
 3. 界面如下图所示：
 
-<img width="375" alt="image" src="https://github.com/SWHL/RapidVideOCR/assets/28639377/47fef4d4-ec88-4474-a360-839039b0ac9b">  <img width="375" alt="image" src="https://github.com/SWHL/RapidVideOCR/assets/28639377/5fe7eea6-30a7-4ef7-86a5-1b68b5f44778">
+<img src="https://img-blog.csdnimg.cn/6d6408be3bd74dca94e7bd5186915f4b.png" width=50%>
+<img src="https://img-blog.csdnimg.cn/d47c55dbddd347119288dfd4d52b6ae7.png" width=50%>
 
 4. 界面各个部分介绍
-  - RapidVideOCR:
-    - 图像目录：指的是**VideoSubFinder**软件生成的**RGBImages**或者**TXTImages**目录，必须是这两个目录之一
-    - 保存路径：识别转换后的结果，包括srt文件和txt文件
-    - 叠图识别：勾选后，识别速度会变快。准确率可能差些
-  - VideoSubFinder + RapidVideOCR:
-    - VSF exe路径：本地安装的VideoSubFinder全路径，例如:`G:\ProgramFiles\VideoSubFinder_6.10_x64\Release_x64\VideoSubFinderWXW.exe`
-    - 视频目录：想要提取硬字幕的视频所在目录
-    - 保存路径：保存提取结果的目录
-5. 上述都填好之后，点击OK按钮，即可开始识别。
+	- RapidVideOCR:
+	    - **图像目录**：指的是**VideoSubFinder**软件生成的**RGBImages**或者**TXTImages**目录，必须是这两个目录之一
+	    - **保存路径**：识别转换后的结果，包括srt文件和txt文件
+	    - **叠图识别**：勾选后，识别速度会变快。准确率可能差些
+    - VideoSubFinder + RapidVideOCR:
+	    - **VSF exe路径**：本地安装的VideoSubFinder全路径，例如:`G:\ProgramFiles\VideoSubFinder_6.10_x64\Release_x64\VideoSubFinderWXW.exe`
+	    - **视频目录**：想要提取硬字幕的视频所在目录
+	    - **保存路径**：保存提取结果的目录
+6. 上述都填好之后，点击OK按钮，即可开始识别。

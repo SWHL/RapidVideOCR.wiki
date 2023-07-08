@@ -1,3 +1,6 @@
+#### 🤓2023-07-08 v2.2.2 update:
+- Fixed the problem that the Chinese path could not be read during batch recognition
+- Skip issue in SRT when fixing missing axes. At present, when a certain axis fails to be recognized, the position will be vacated, which is convenient for proofreading.
 #### 🐲2023-06-22 v2.2.0 update:
 - This version is compatible with `v2.1.x`, that is, the previous usage is still available.
 - To integrate VSF's CLI into the library, just specify the full path of `VideoSubFinderWXW.exe`.

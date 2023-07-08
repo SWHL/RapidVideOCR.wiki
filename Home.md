@@ -6,6 +6,7 @@
 #### 更新日志
 - [中文版](https://github.com/SWHL/RapidVideOCR/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 - [英文版](https://github.com/SWHL/RapidVideOCR/wiki/Changelog)
+- [桌面版](https://github.com/SWHL/RapidVideOCR/wiki/%E6%A1%8C%E9%9D%A2%E7%89%88%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 
 #### VideoSubFinder
 - [VideoSubFinder CLI参数解析](https://github.com/SWHL/RapidVideOCR/wiki/VideoSubFinder-CLI%E5%8F%82%E6%95%B0%E8%A7%A3%E6%9E%90)

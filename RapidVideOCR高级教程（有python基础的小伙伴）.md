@@ -18,8 +18,8 @@
        # out_format: 输出格式选择，[srt, txt, all], 默认是 all
        # is_print_console: 是否打印结果，[0, 1], 默认是0，不打印
        extractor = RapidVideOCR(is_concat=False,
-                                   out_format='all',
-                                   is_print_console=False)
+                                out_format='all',
+                                is_print_console=False)
 
        # Windows端，需要这样写： rgb_dir = r'G:\ProgramFiles\_self\RapidVideOCR\test_files\RGBImages'
        # Linux / Mac 下面这样写

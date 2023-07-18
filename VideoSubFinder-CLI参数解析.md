@@ -1,6 +1,6 @@
 终端执行：`VideoSubFinderWXW.exe -h`
 
-```bash
+```python
 This program was written by Simeon Kosnitsky. 
 Published under public domain license.
 

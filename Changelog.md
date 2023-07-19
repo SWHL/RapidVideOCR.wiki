@@ -1,3 +1,5 @@
+#### 🛶 2023-07-19 v2.2.4 update:
+- Increase the adaptation of VSF parameters. During command line mode and class initialization, it is possible to specify parameters with the same name for VSF commands.
 #### 🤓2023-07-08 v2.2.2 update:
 - Fixed the problem that the Chinese path could not be read during batch recognition
 - Skip issue in SRT when fixing missing axes. At present, when a certain axis fails to be recognized, the position will be vacated, which is convenient for proofreading.

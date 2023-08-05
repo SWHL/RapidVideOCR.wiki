@@ -1,3 +1,6 @@
+#### ♦ 2023-08-05 v2.2.4 update:
+- Fixed index error in concat_rec_mode.
+- Add logging module for easy feedback.
 #### 🛶 2023-07-19 v2.2.4 update:
 - Increase the adaptation of VSF parameters. During command line mode and class initialization, it is possible to specify parameters with the same name for VSF commands.
 #### 🤓2023-07-08 v2.2.2 update:
